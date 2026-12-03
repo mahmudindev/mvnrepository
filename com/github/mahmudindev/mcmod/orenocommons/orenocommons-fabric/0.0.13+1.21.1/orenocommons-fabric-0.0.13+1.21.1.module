@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.mahmudindev.mcmod.orenocommons",
+    "module": "orenocommons-fabric",
+    "version": "0.0.13+1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.21.1.jar",
+          "url": "orenocommons-fabric-0.0.13+1.21.1.jar",
+          "size": 88854,
+          "sha512": "209a277d235c4897094765ca2889b53ec43ad2662d4e198ed82354df759b67562f7b6469a8a85373ac63e8dd01e2755dcfe4faa59f15617a84c2e3f7ca968d7d",
+          "sha256": "2e3b2f53a45acc2bfc02a3949b39f1b9c8dedf2dbdd5b5b2b8c415ac27b69963",
+          "sha1": "0c718fdc9ef5be473d3877a6688aa92cec855a34",
+          "md5": "78fa9be3574032ed7bdc76348f736942"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.14"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.104.0+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.21.1.jar",
+          "url": "orenocommons-fabric-0.0.13+1.21.1.jar",
+          "size": 88854,
+          "sha512": "209a277d235c4897094765ca2889b53ec43ad2662d4e198ed82354df759b67562f7b6469a8a85373ac63e8dd01e2755dcfe4faa59f15617a84c2e3f7ca968d7d",
+          "sha256": "2e3b2f53a45acc2bfc02a3949b39f1b9c8dedf2dbdd5b5b2b8c415ac27b69963",
+          "sha1": "0c718fdc9ef5be473d3877a6688aa92cec855a34",
+          "md5": "78fa9be3574032ed7bdc76348f736942"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.21.1-sources.jar",
+          "url": "orenocommons-fabric-0.0.13+1.21.1-sources.jar",
+          "size": 8962,
+          "sha512": "73a9cb61e14bc57ad42c16e05916568edf41be848e97ed03524d483d5ea3dc4a806b334860e600cf626549705a63a13658f1e427c9aa2524fd785de2093fa51e",
+          "sha256": "0aecd1e7ca46a02cb50f72db2bff069dc64d57e64bd3f6c6159f1cb836c3e2c6",
+          "sha1": "a72c31ac8d9e42e11ec082dcaf6eaaec389fac9e",
+          "md5": "c902cbadf1de37ce3b0dba33cdc04505"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.21.1-dev-shadow.jar",
+          "url": "orenocommons-fabric-0.0.13+1.21.1-dev-shadow.jar",
+          "size": 44769,
+          "sha512": "7d0dc31854951de8419fedf710db72403c095061d942cea9b80628969c89cec59e1dcba5cc2131af33754d0208cadb35a48f22f4ac4d83a193d834ced85f91ae",
+          "sha256": "6cc8168b031324c7e1df90a090301371f34975182a622752ab8ed35c8e38391e",
+          "sha1": "43e3641ed6995038e7a3640d9cdacfcee95c6f5e",
+          "md5": "eedc6d4dcdad04453b387dbf8e2ed571"
+        }
+      ]
+    }
+  ]
+}
