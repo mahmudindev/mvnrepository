@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.mahmudindev.mcmod.orenocommons",
+    "module": "orenocommons-common",
+    "version": "0.0.13+1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "orenocommons-common-0.0.13+1.20.1.jar",
+          "url": "orenocommons-common-0.0.13+1.20.1.jar",
+          "size": 33017,
+          "sha512": "b7b980a3adc951486c90519a34eefe4d60d4c074e209eadbc1752d773716bfb4741356bc9f7a2827090ecaeb5ad94deff2bb508cf51494a1c3290ab23c603c09",
+          "sha256": "cdfd0e2c3b976c40d3ad941fa70ffda34b5e5346c3236a413acbd647976ca340",
+          "sha1": "48e04a64129e85fc5b1fe3262b53b9739201f255",
+          "md5": "f2edc9801c9c69dd4b8ee9eb6cd1f553"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.semver4j",
+          "module": "semver4j",
+          "version": {
+            "requires": "6.0.0"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "orenocommons-common-0.0.13+1.20.1.jar",
+          "url": "orenocommons-common-0.0.13+1.20.1.jar",
+          "size": 33017,
+          "sha512": "b7b980a3adc951486c90519a34eefe4d60d4c074e209eadbc1752d773716bfb4741356bc9f7a2827090ecaeb5ad94deff2bb508cf51494a1c3290ab23c603c09",
+          "sha256": "cdfd0e2c3b976c40d3ad941fa70ffda34b5e5346c3236a413acbd647976ca340",
+          "sha1": "48e04a64129e85fc5b1fe3262b53b9739201f255",
+          "md5": "f2edc9801c9c69dd4b8ee9eb6cd1f553"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-common-0.0.13+1.20.1-sources.jar",
+          "url": "orenocommons-common-0.0.13+1.20.1-sources.jar",
+          "size": 19323,
+          "sha512": "e31286a5ab7645bd2c26b6357049900571bc8b7b0897453de0c33fbbd32d346e6343db87e096174c0cf7247625a2e85f5bb5f59fce06149d1dde4031a75c9022",
+          "sha256": "69d7f603c1e4c229a2d3106629bc62f141e49e370ebbe7be67607c368d94ee94",
+          "sha1": "0efc74e073043be9a61ba40e4dba524619943a16",
+          "md5": "07659983ff7906b38ca6541160a0db2d"
+        }
+      ]
+    }
+  ]
+}

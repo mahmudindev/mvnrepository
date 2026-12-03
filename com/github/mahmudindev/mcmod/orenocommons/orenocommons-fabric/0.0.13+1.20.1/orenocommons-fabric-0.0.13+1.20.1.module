@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.mahmudindev.mcmod.orenocommons",
+    "module": "orenocommons-fabric",
+    "version": "0.0.13+1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.20.1.jar",
+          "url": "orenocommons-fabric-0.0.13+1.20.1.jar",
+          "size": 86637,
+          "sha512": "b69511dacb3bd283048daa447e3e29a270544ac755da99d3c04da5744e1e9d3c33b408aec8c48644ee7b8c075599e367654716ffd14c332f629d4c609ad85ee2",
+          "sha256": "f2d61571c1d3f96600703a7fa9a06e5b0747dbf0bb47e3fec19f9dbcb335e0f6",
+          "sha1": "a7a8fb23fdffb0599e0095dc67b977201fa3e848",
+          "md5": "1eb9c9a1a26e2ad6d404017cfd188f72"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.14"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.92.6+1.20.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.20.1.jar",
+          "url": "orenocommons-fabric-0.0.13+1.20.1.jar",
+          "size": 86637,
+          "sha512": "b69511dacb3bd283048daa447e3e29a270544ac755da99d3c04da5744e1e9d3c33b408aec8c48644ee7b8c075599e367654716ffd14c332f629d4c609ad85ee2",
+          "sha256": "f2d61571c1d3f96600703a7fa9a06e5b0747dbf0bb47e3fec19f9dbcb335e0f6",
+          "sha1": "a7a8fb23fdffb0599e0095dc67b977201fa3e848",
+          "md5": "1eb9c9a1a26e2ad6d404017cfd188f72"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.20.1-sources.jar",
+          "url": "orenocommons-fabric-0.0.13+1.20.1-sources.jar",
+          "size": 8862,
+          "sha512": "5670e7c75e65d1be3535bb3e1e70fb707383a593e84d03aad1d613289b6451a57ec48615687814fa9e2f1c981092b6f33c67bf1b823c7bfd145848112a3fcf04",
+          "sha256": "b8a65fc4e00c3092a519aff0d8ea50c01d4b5d2747f57081058c7af1ceb7d064",
+          "sha1": "de863a1d6d76a6b6f32ad1008e62614f519057a2",
+          "md5": "5e513c22bdf2c3355c45aa7c431dbfe9"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+1.20.1-dev-shadow.jar",
+          "url": "orenocommons-fabric-0.0.13+1.20.1-dev-shadow.jar",
+          "size": 42376,
+          "sha512": "17771586a51519d9a0f6fd0ceb87a1f2e437d8a64f16a867aacd576732b91453f1f65a26ee10dfad0a124cb752d0fccbf627b49c8182aa65c70fa845c2f1a41e",
+          "sha256": "b28768252347f808cc384d79193ee2f2275a18b987a30fd3a08374dc8195adae",
+          "sha1": "4b6c1dfc18b17ab8e3d63160a1c6cc628b01af7a",
+          "md5": "b53954b396e36abe57e94d1306294176"
+        }
+      ]
+    }
+  ]
+}
