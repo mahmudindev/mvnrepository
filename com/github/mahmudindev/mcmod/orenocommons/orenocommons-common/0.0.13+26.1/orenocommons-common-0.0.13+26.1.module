@@ -1,0 +1,113 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.mahmudindev.mcmod.orenocommons",
+    "module": "orenocommons-common",
+    "version": "0.0.13+26.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "orenocommons-common-0.0.13+26.1.jar",
+          "url": "orenocommons-common-0.0.13+26.1.jar",
+          "size": 31756,
+          "sha512": "18f9142e50766463a77c1e169f14fe123250e53501cafdcad56091ed61dda435389730a39aa59405503c045a32b13bd04ab0aa4b45475d9774e348c836d91b0b",
+          "sha256": "156ef91bd22ca0ceb4f83f60c239ce32a3a3413ed26418cd42734de8027f2419",
+          "sha1": "ea856700b97af25af21d2564f71fdeca7fd2cecc",
+          "md5": "548eed35dce48a9909e7dc33729005b9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.semver4j",
+          "module": "semver4j",
+          "version": {
+            "requires": "6.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "orenocommons-common-0.0.13+26.1.jar",
+          "url": "orenocommons-common-0.0.13+26.1.jar",
+          "size": 31756,
+          "sha512": "18f9142e50766463a77c1e169f14fe123250e53501cafdcad56091ed61dda435389730a39aa59405503c045a32b13bd04ab0aa4b45475d9774e348c836d91b0b",
+          "sha256": "156ef91bd22ca0ceb4f83f60c239ce32a3a3413ed26418cd42734de8027f2419",
+          "sha1": "ea856700b97af25af21d2564f71fdeca7fd2cecc",
+          "md5": "548eed35dce48a9909e7dc33729005b9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-common-0.0.13+26.1-sources.jar",
+          "url": "orenocommons-common-0.0.13+26.1-sources.jar",
+          "size": 16249,
+          "sha512": "122eefe2ab7566b4a53186176d276c547738bac00472b108773bd1dd433e3d65f9e4e0434814382ec148235c099987e3661980e76da6edd7bb933a0c70406bfc",
+          "sha256": "d306723ae9d60dd825666a9756fafb9a8930fb965116c9db7c5281c0cab95984",
+          "sha1": "b0580b6d6eebf34cf2d8c4673bcefffda295d31a",
+          "md5": "6f7528608202b255dc29b1bf0aed08ea"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-common-0.0.13+26.1-javadoc.jar",
+          "url": "orenocommons-common-0.0.13+26.1-javadoc.jar",
+          "size": 4265663,
+          "sha512": "07b245c59f6f838ce3c06e49682be8e5446178eb39bcfcc47cf3c2f5880937700619f1546352495b01b2914a3ff3837981358f413fb79489f645c0660018bd6d",
+          "sha256": "a38ebb1183abf2d5646f321decbe007d9e20d68cd602a22acc6667b623bc47bc",
+          "sha1": "8576b554c66754490ba6f8a457a9a1b08d6d7569",
+          "md5": "be2ed67740df5ad41b610e1ab14bbb12"
+        }
+      ]
+    }
+  ]
+}

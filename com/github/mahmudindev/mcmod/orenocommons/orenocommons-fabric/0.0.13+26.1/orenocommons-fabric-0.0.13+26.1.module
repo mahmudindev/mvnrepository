@@ -1,0 +1,127 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.mahmudindev.mcmod.orenocommons",
+    "module": "orenocommons-fabric",
+    "version": "0.0.13+26.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+26.1.jar",
+          "url": "orenocommons-fabric-0.0.13+26.1.jar",
+          "size": 89340,
+          "sha512": "6e0e197f0a8a070ad57de0ffad1d7a0bf4569e9768fcaa155551cf9dbc539602d52135c8f2195b406e41ee48610ddef46ef36361d92bb65966aa637b4a173e99",
+          "sha256": "8a02117672156750791a15378683891853ee53bfa35ec3c0153bc3e79c157d45",
+          "sha1": "5a90cb0bc3cb21583640c12093703150c850ddc4",
+          "md5": "0872cb310829167212b0b55556942c5e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.2"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.145.1+26.1"
+          }
+        },
+        {
+          "group": "org.semver4j",
+          "module": "semver4j",
+          "version": {
+            "requires": "6.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+26.1.jar",
+          "url": "orenocommons-fabric-0.0.13+26.1.jar",
+          "size": 89340,
+          "sha512": "6e0e197f0a8a070ad57de0ffad1d7a0bf4569e9768fcaa155551cf9dbc539602d52135c8f2195b406e41ee48610ddef46ef36361d92bb65966aa637b4a173e99",
+          "sha256": "8a02117672156750791a15378683891853ee53bfa35ec3c0153bc3e79c157d45",
+          "sha1": "5a90cb0bc3cb21583640c12093703150c850ddc4",
+          "md5": "0872cb310829167212b0b55556942c5e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+26.1-sources.jar",
+          "url": "orenocommons-fabric-0.0.13+26.1-sources.jar",
+          "size": 22680,
+          "sha512": "3459184466b1eddb266ceecbcc296a1a951a4d9c84ad66eed2b8e6e824b0213048470e91b570d00447b9937d8458e47fbd9f224439beb4de8ba265b5e0b8a98f",
+          "sha256": "2446e5cee3cbf31e3b9075175c8123dec4146bba606a2f31fadae4c7ab3aace7",
+          "sha1": "e9a52e59b0d93ccd8f78347059266175b367f0e8",
+          "md5": "99e8ce1095b2214b851e1965797b4db9"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "orenocommons-fabric-0.0.13+26.1-javadoc.jar",
+          "url": "orenocommons-fabric-0.0.13+26.1-javadoc.jar",
+          "size": 4293963,
+          "sha512": "6ac83e5f94349db6ee7c6cadd9a2a2334658b6ac3ec06864207d2fbc9a3362faefbd728b104ed2688de37e65d2b6f6c20389f22c57da95e11e8f4d8950bc7f20",
+          "sha256": "8ff93bd4d3f5a1027067e0316b7fb92a68b308867193bfaf54d4968fb25ee6db",
+          "sha1": "cff143dc5c86f8d289e370d226ed2e3e52f519ac",
+          "md5": "e4c52e5c871d186ac5ed723774db0978"
+        }
+      ]
+    }
+  ]
+}
